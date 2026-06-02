@@ -1,0 +1,51 @@
+/* Variables de color corporativo */
+:root {
+    --primary-color: #263238; /* Gris oscuro */
+    --secondary-color: #FB8C00; /* Naranja */
+    --success-color: #43A047; /* Verde */
+    --bg-color: #F5F5F5; /* Gris claro */
+}
+
+/* Tarjetas KPI */
+.kpi-card {
+    background-color: white;
+    border-radius: 10px;
+    padding: 20px;
+    box-shadow: 0 4px 6px rgba(0,0,0,0.05);
+    border-left: 5px solid var(--secondary-color);
+    margin-bottom: 20px;
+}
+
+.kpi-card.success {
+    border-left: 5px solid var(--success-color);
+}
+
+.kpi-title {
+    color: var(--primary-color);
+    font-size: 14px;
+    font-weight: 600;
+    text-transform: uppercase;
+    margin-bottom: 10px;
+}
+
+.kpi-value {
+    color: var(--primary-color);
+    font-size: 28px;
+    font-weight: bold;
+}
+
+/* Ajustes generales */
+.stButton>button {
+    background-color: var(--secondary-color);
+    color: white;
+    border-radius: 8px;
+    border: none;
+    padding: 10px 24px;
+    font-weight: bold;
+    transition: all 0.3s;
+}
+
+.stButton>button:hover {
+    background-color: #E65100;
+    color: white;
+}
